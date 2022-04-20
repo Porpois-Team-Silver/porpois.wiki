@@ -1,2 +1,4 @@
-This is an updated version of the list of terms your team has maintained through CS 410 and CS 411W.
-
+**community-focused**: actively seeking local people, businesses, and products to build a network of mutually beneficial relationships. 
+**search operators**: specific symbols or words used to make search results more precise.
+**self-care**: attending to one's physical or mental health, generally without medical or other professional consultation.
+**socio-economic issues**: the interaction of complex social and economic challenges can cause widespread life disruptions--as Covid-19 has most recently.
