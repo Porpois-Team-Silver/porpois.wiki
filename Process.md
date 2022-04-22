@@ -1,4 +1,5 @@
 # Process
+**Authors:** Chris Palmer
 
 ## Account Creation
 
