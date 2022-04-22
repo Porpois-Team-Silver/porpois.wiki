@@ -1,4 +1,3 @@
-# Process
 **Authors:** Chris Palmer, Devin Suttler
 
 ## Account Creation
