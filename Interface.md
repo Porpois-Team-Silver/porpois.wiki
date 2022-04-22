@@ -22,4 +22,7 @@ A user selects either the green or red icon indicating they would like to see gr
 <a href="https://ibb.co/WHwq0vJ"><img src="https://i.ibb.co/vcGgh4n/negative-vote.png" alt="negative-vote" border="0" /></a>
 
 ## Account Page
+
+Information shown here includes nickname, user-supplied zip code, and a pie chart displaying the distribution of activity types the user has completed thus far. 
+
 <a href="https://ibb.co/BfJLYmC"><img src="https://i.ibb.co/VLGVkdq/profile-page.png" alt="profile-page" border="0" /></a>
