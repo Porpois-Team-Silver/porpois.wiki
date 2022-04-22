@@ -8,11 +8,14 @@ Account creation begins when a user first launches the application. The user wil
 * Nickname (this may be whichever name the user chooses)
 * Zip code (necessary to provide location specific information)
 
-After this initial set up is complete no further account creation steps are required.
+After this initial set up is complete no further account creation steps are required.<br><br>
+
+<a href="https://ibb.co/9nVtYvw"><img src="https://i.ibb.co/8Mdc8Bz/Account-creation.png" alt="Account-creation" border="0"></a>
 
 ## Account Deletion
 
-All information related to user accounts are is deleted upon application uninstallation. 
+By selecting the 'clear' button, all information related to user accounts are is deleted upon application uninstallation.<br><br>
+<a href="https://ibb.co/tZzWxY8"><img src="https://i.ibb.co/dbtzLkG/Profile-page.png" alt="Profile-page" border="0"></a>
 
 ## Feed Navigation
 
