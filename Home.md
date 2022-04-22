@@ -1,5 +1,4 @@
-# Welcome! 
-# Thank you for choosing Porpoise!!!
+# Welcome && Thank you for choosing Porpoise!!!
 
 ### Why porpoise?
 
