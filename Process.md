@@ -16,7 +16,14 @@ All information related to user accounts are is deleted upon application uninsta
 
 ## Feed Navigation
 
-*insert instructions*
+The activity feed will display tasks to complete. When the application is first opened, the activity feed will display a list of tasks from every category. This is a randomized feed. Each color group represents a category. For example all the reddish tasks are from the connect category.
+
+<a href="https://ibb.co/fXN2RPx"><img src="https://i.ibb.co/ZfgVskM/Screen-Shot-2022-04-18-at-14-14-37.png" alt="Screen Shot 2022-04-18 at 14.14.37" border="0"></a>
+
+By clicking either the red or green fish button, a user can like or dislike a task. Currently if a user likes a task, they will be greeted with a message that lets the user know that the task will be displayed more often.
+
+<a href="https://ibb.co/XLRtmGw"><img src="https://i.ibb.co/sRYqLXB/category-selection.png" alt="category-selection" border="0" /></a>
+
 
 ## Content Tailoring
 
