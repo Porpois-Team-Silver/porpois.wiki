@@ -1,3 +1,5 @@
+The following is a list of commonly used terms and phrases within the documentation alongside their corresponding definitions / interpretations:
+
 **community-focused**: actively seeking local people, businesses, and products to build a network of mutually beneficial relationships.
 
 **search operators**: specific symbols or words used to make search results more precise.  
