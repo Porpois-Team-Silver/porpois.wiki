@@ -13,11 +13,12 @@ Porpois interface is designed to be user-friendly and utilizes bright colors to 
 <a href="https://ibb.co/XLRtmGw"><img src="https://i.ibb.co/sRYqLXB/category-selection.png" alt="category-selection" border="0" /></a>
 
 ## Activity Suggestion Modification
+A user selects either the green or red icon indicating they would like to see greater or fewer suggestions of the same category as the activity suggested.
 
-### Positive Upvote
+### Positive Vote
 <a href="https://ibb.co/Yy20BPg"><img src="https://i.ibb.co/b21b5Qt/positive-vote.png" alt="positive-vote" border="0" /></a>
 
-### Negative Upvote
+### Negative Vote
 <a href="https://ibb.co/WHwq0vJ"><img src="https://i.ibb.co/vcGgh4n/negative-vote.png" alt="negative-vote" border="0" /></a>
 
 ## Account Page
