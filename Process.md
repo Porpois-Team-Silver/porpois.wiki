@@ -1,4 +1,4 @@
-**Authors:** Chris Palmer, Devin Suttler
+**Authors:** Chris Palmer, Devin Suttler, Eve Wichmann
 
 ## Account Creation
 
@@ -45,3 +45,10 @@ The activity feed page offers positive and negative buttons to help tailor the u
 In order to see more activities like the one presented to the user on their feed, they simply click the positive "Up" button to add weight to that activity type in the suggestion algorithm.
 
 Conversely, if a user would like to see less of an activity type they may press the negative "Down" button to decrease the weight that activity type has in the suggestion algorithm. 
+
+
+## Activity Database 
+
+Porpois has a rich and expanding library of suggested tasks for its users and already includes 140 handwritten app-tailored suggestions developed from leading experts in mental health including the American Psychological Association, Harvard Health, American Journal of Psychiatry, The British Psychological Society, and Psychology Today.
+
+Expanding the suggested tasks to create a better and more fulfilled experience for our users has always been core to our process. For this the Porpois Activity Creator Tool was made. It allows admins to easily add a fully-implemented version of any task right to the application from our Firebase Database. It was created in Python for Windows 10 desktops.
