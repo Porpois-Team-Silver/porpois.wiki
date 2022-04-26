@@ -47,7 +47,7 @@ In order to see more activities like the one presented to the user on their feed
 
 Conversely, if a user would like to see less of an activity type they may press the negative "Down" button to decrease the weight that activity type has in the suggestion algorithm. 
 
-The 'likes' of each category are saved. The percentages of your 'likes' can be seen on the user's profile page.   
+The 'likes' of each category are saved. The distribution of 'likes' can be seen on the user's profile page.   
 
 
 ## Activity Database 
