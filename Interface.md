@@ -1,4 +1,4 @@
-**Authors:** Chris Palmer
+**Authors:** Chris Palmer, Devin Barry
 
 Porpois interface is designed to be user-friendly and utilizes bright colors to invoke feelings of calmness. Following is a list of the various screens a user would come across and their purpose in the overall functionality of the application.
 
@@ -25,6 +25,6 @@ A user selects either the green or red icon indicating they would like to see gr
 
 ## Account Page
 
-Information shown here includes nickname, user-supplied zip code, and a pie chart displaying the distribution of 'likes' the user has accumulated. 
+Information shown here includes nickname, user-supplied zip code, and a pie chart displaying the distribution of 'Positive Votes' the user has accumulated. 
 
 <a href="https://ibb.co/BfJLYmC"><img src="https://i.ibb.co/VLGVkdq/profile-page.png" alt="profile-page" border="0" /></a>
