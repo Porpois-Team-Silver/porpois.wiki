@@ -1,4 +1,4 @@
-**Authors:** Chris Palmer, Devin Suttler, Eve Wichmann
+**Authors:** Chris Palmer, Devin Suttler, Eve Wichmann, Devin Barry
 
 ## Account Creation
 
@@ -13,7 +13,8 @@ After this initial set up is complete no further account creation steps are requ
 
 ## Account Deletion
 
-By selecting the 'clear' button, all information related to user accounts are is deleted upon application uninstallation.<br><br>
+There are two ways to delete a user's account. The first method is by pressing the 'clear' button from the profile page. The second method is by uninstalling the application itself. <br><br>
+
 <a href="https://ibb.co/tZzWxY8"><img src="https://i.ibb.co/dbtzLkG/Profile-page.png" alt="Profile-page" border="0"></a>
 
 ## Feed Navigation
