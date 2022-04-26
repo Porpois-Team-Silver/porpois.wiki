@@ -15,7 +15,7 @@ After this initial set up is complete no further account creation steps are requ
 
 There are two ways to delete a user's account. The first method is by pressing the 'clear' button from the profile page. The second method is by uninstalling the application itself. <br><br>
 
-<a href="https://ibb.co/tZzWxY8"><img src="https://i.ibb.co/dbtzLkG/Profile-page.png" alt="Profile-page" border="0"></a>
+<a href="https://ibb.co/z48B8kD"><img src="https://i.ibb.co/gRvfvnh/Screenshot-20220426-183156.png" alt="Screenshot-20220426-183156" border="0"></a>
 
 ## Feed Navigation
 
