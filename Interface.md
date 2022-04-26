@@ -27,4 +27,4 @@ A user selects either the green or red icon indicating they would like to see gr
 
 Information shown here includes nickname, user-supplied zip code, and a pie chart displaying the distribution of 'Positive Votes' the user has accumulated. 
 
-<a href="https://ibb.co/v1mwd3R"><img src="https://i.ibb.co/5TvMjrw/Screenshot-20220426-182606.png" alt="Screenshot-20220426-182606" border="0"></a>
+<a href="https://ibb.co/z48B8kD"><img src="https://i.ibb.co/gRvfvnh/Screenshot-20220426-183156.png" alt="Screenshot-20220426-183156" border="0"></a>
