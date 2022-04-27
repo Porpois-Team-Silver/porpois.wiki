@@ -55,3 +55,5 @@ The 'likes' of each category are saved. The distribution of 'likes' can be seen 
 Porpois has a rich and expanding library of suggested tasks for its users and already includes 140 handwritten app-tailored suggestions developed from leading experts in mental health including the American Psychological Association, Harvard Health, American Journal of Psychiatry, The British Psychological Society, and Psychology Today.
 
 Expanding the suggested tasks to create a better and more fulfilled experience for our users has always been core to our process. For this the Porpois Activity Creator Tool was made. It allows admins to easily add a fully-implemented version of any task right to the application from our Firebase Database. It was created in Python for Windows 10 desktops.
+
+<a href="https://ibb.co/9nVtYvw"><img src="https://ibb.co/qpJf7zP" alt="Activity-Creator-Tool" border="0"></a>
