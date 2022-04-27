@@ -2,11 +2,19 @@
 
 ## Why Porpois?
 
-The Center for Disease Control confirmed the first case of COVID-19 in the United States on January 20, 2020, from lab samples taken in Washington State on January 18, 2020. The disease began to spread rapidly which changed the way United States citizens lived their everyday lives. Social distancing and stay at home mandates were ordered by state governments which kept many citizens isolated from friends, family, and coworkers. With no end in sight, citizens began to adapt to this new lifestyle. Many people lost their jobs as the unemployment rates climbed from 3.6% in 2019 to 5.2% in 2021, according to the Bureau of Labor Statistics. Many workers, who were fortunate enough to keep their jobs. Work and school from home slowly became the new normal lifestyle. This isolation created a new problem for many citizens as the number mental health diagnoses began to rise. An article from the Center for Disease Control’s Morbidity and Mortality Weekly Report stated a 30% increase in adults who reported anxiety and/or general depressive disorder. The same article also reported a significant decrease in physical activity of all residents in the United States.<br>
-**Author:** Devin Suttler
+Social distancing and stay at home mandates shocked all of us in 2020, as we abruptly became isolated from friends, family, and coworkers. With no end in sight, this became the new normal.
+
+Many lost their jobs as the unemployment rates climbed from 3.6% in 2019 to 5.2% in 2021, and the challenges of working and learning from home left many unsure how to proceed. All the while, the number mental health diagnoses began to rise. We ended up with a third of adults reporting anxiety and/or general depressive disorder, and a significant decrease in physical activity of all residents in the United States. 
+
+Changes in normal life patterns left many feeling unsure how to connect with others, stay healthy, and remain close to their communities despite mask and distancing mandates. Using research from professionals in the fields of Psychology, Psychiatry, and Medicine, Porpois was created to help people reconnect and restore.<br><br>
+**Authors:** Devin Suttler, Eve Wichmann<br><br>
 
 ## Presenting: Porpois!!!
 
-The objective of Porpois will be to give people another option to improve their situation, and hopefully create joy and happiness along the way. The application will achieve this by suggesting small tasks of wellness for the user to complete. Each task completed will give the user PorPoints. After a certain number of PorPoints, the user will gain a level. This gamification is purely for the user in which they can choose to share to social media if they so choose. Porpois will target customers who are trying to recalibrate after a large life change. Large life changes would be anyone who will be recently retired, recently unemployed, or just moved to a different area. The application will also target those who want to do more but may feel indecisive or isolated. Anyone can get lost in their work, school, etc. Porpois can help people take a few moments to help themselves and improve their wellness.<br>
-**Author:** Devin Suttler
+Porpois gives expert backed advice to improve physical and mental health, while hopefully creating joy and happiness along the way. 
+
+Porpois does this by suggesting small wellness tasks for the user to complete. Each task completed gives the user PorPoints, which can increase their wellness 'level.' Users can even share their progress in connecting with themselves and their community on to social media! 
+
+The application not only targets those who had difficulties during COVID-19, but anyone who has has large life changes, such as being recently retired, unemployed, just moved to a different area, or that may feel indecisive or isolated. Porpois can help people take a few moments to explore new ideas and activities which will reinvigorate their mind and body, and improve total wellness.<br><br>
+**Authors:** Devin Suttler, Eve Wichmann
 
