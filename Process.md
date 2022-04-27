@@ -56,4 +56,4 @@ Porpois has a rich and expanding library of suggested tasks for its users and al
 
 Expanding the suggested tasks to create a better and more fulfilled experience for our users has always been core to our process. For this the Porpois Activity Creator Tool was made. It allows admins to easily add a fully-implemented version of any task right to the application from our Firebase Database. It was created in Python for Windows 10 desktops.
 
-<a href="https://ibb.co/9nVtYvw"><img src="https://ibb.co/qpJf7zP" alt="Activity-Creator-Tool" border="0"></a>
+<a href="https://ibb.co/qpJf7zP"><img src="https://i.ibb.co/hVYjLkt/porpois-activity-creator.png" alt="porpois-activity-creator" border="0"></a>
